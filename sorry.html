@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<title>Sorry Page</title>
+<style>
+body{
+  text-align:center;
+  font-family: Arial, sans-serif;
+  background:#fff3f3;
+}
+
+.scene{
+  display:flex;
+  justify-content:center;
+  gap:40px;
+  margin-top:30px;
+}
+
+.girl, .boy{
+  font-size:90px;
+}
+
+.boy{
+  animation:squat 1s infinite;
+}
+
+@keyframes squat{
+  0%{transform:translateY(0);}
+  50%{transform:translateY(40px);}
+  100%{transform:translateY(0);}
+}
+
+#text{
+  font-size:36px;
+  color:red;
+  margin-top:20px;
+  font-weight:bold;
+}
+
+input{
+  margin-top:30px;
+  padding:10px;
+  font-size:18px;
+}
+</style>
+</head>
+
+<body>
+
+<h2>👇 Yahan type karo</h2>
+<input type="text" placeholder="Sorry likho..." oninput="showSorry()">
+
+<div class="scene">
+  <div class="girl">👧</div>
+  <div class="boy">🙇‍♂️</div>
+</div>
+
+<div id="text"></div>
+
+<script>
+function showSorry(){
+  document.getElementById("text").innerText = "SORRY 😔";
+}
+</script>
+
+</body>
+</html>
